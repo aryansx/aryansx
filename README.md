@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="ARYAN SAINI - STUDYING UNDERGRADUATE COMPUTER SCIENCE &amp; ARTIFICAL INTELLIGENCE" width="1000" />
+  <img src="./assets/profile-banner.svg" alt="ARYAN SAINI - STUDYING UNDERGRADUATE COMPUTER SCIENCE &amp; ARTIFICIAL INTELLIGENCE" width="1000" />
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@ I'm Aryan, an undergraduate student studying Computer Science & Artifical Intell
 | Project | What it does | Built with |
 | :--- | :--- | :--- |
 | **[ChemSpec](https://github.com/charles-mills/ChemSpec)** | Explore chemical reactions, follow changes atom by atom, and see the outcome in 3D. Built for OpenAI Build Week 2026. | `Rust` |
-| **[Black Ops 2 PS5 Patch](https://github.com/aryansx/bo2-ps5-patch)** | Run the PS5 version of Black Ops 2 at 4K/60 or 1440p/120 (beta) in campaign and Zombies, on homebrew-enabled consoles. | `C` · `Python` |
+| **[Black Ops 2 PS5 Patch](https://github.com/aryansx/bo2-ps5-patch)** | Run the PS5 version of Black Ops 2 at 4K/60 or 1440p/120 on homebrew-enabled consoles. | `C` · `Python` |
 | **[CH720 Control](https://github.com/aryansx/sony-ch720n-control)** | Control Sony WH-CH720N headphones directly over Bluetooth on Linux — noise cancellation, ambient sound, EQ, and more. | `Rust` · `Linux` |
 | **[Chat Application](https://github.com/aryansx/Chat-Application)** | A chat application I built for my **A-level Computer Science NEA**. | `C#` |
 
